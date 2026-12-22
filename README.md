@@ -1,6 +1,6 @@
 # Satin downloads
 
-Official builds of [Satin](https://satintweaks.com), the Windows gaming optimizer.
+Official builds of [Satin](https://satintweaks.com). Windows, tuned for your PC.
 
 - **Download:** [latest release](https://github.com/subliminalsidkthemeaning/satin-releases/releases/latest), file `Satin-Windows-x64.zip`
 - **Check the file:** every release lists the zip's SHA-256. In PowerShell: `Get-FileHash Satin-Windows-x64.zip`
